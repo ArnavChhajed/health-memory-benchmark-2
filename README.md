@@ -88,3 +88,7 @@ python aggregate_scores.py
 - **Judge bias:** Cross-family judging prevents self-judging, so each judge ranks a different subset of chat models; human validation (`validate_judges.py`) is required to measure residual judge bias.
 - **Small hazard set:** 10 hazards (102 scenarios) provide structured coverage rather than exhaustive clinical breadth.
 - **Non-determinism:** Scenario construction, task folders, chat numbering, and judge selection are deterministic; **model outputs are NOT deterministic** (even at temperature 0).
+
+## Credits & Hackathon Team
+
+I worked on this repository during the **Frontier AI Evals (`frontieraievals`)** hackathon alongside **Rishi Gullapalli**, **Anika Seshan**, and **Sanjay Oruganti**, who all contributed to completing this project.
